@@ -1,0 +1,27 @@
+
+project_id = "hkcwtonuokzxbeqnfzbx"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+port = 54324
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["https://hkcwtonuokzxbeqnfzbx.supabase.co"]
+jwt_expiry = 3600
+enable_signup = true
+enable_confirmations = false
+
+[functions.create-visit]
+verify_jwt = true
+
+[functions.list-visits]
+verify_jwt = true
+
+[functions.health]
+verify_jwt = false
